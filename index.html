@@ -25,7 +25,7 @@
 <div class="foot"><button type="button" class="btn" id="cancel">ยกเลิก</button><button class="btn primary" id="save">บันทึก</button></div><div id="formmsg" class="status"></div></form></div></div>
 <script type="module">
 import{createClient}from'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-const URL='YOUR_SUPABASE_URL',KEY='YOUR_SUPABASE_ANON_KEY',ready=!URL.startsWith('YOUR_')&&!KEY.startsWith('YOUR_');
+const 'https://fyaubovfhfveytmsxtmc.supabase.co/rest/v1/',KEY='sb_publishable_uuXQtu8Rnq4BJ2UafktiGw_cdrp8BPp',ready=!URL.startsWith('YOUR_')&&!KEY.startsWith('YOUR_');
 const $=id=>document.getElementById(id),money=n=>'฿'+Number(n||0).toLocaleString('th-TH'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let db,items=[],editing=null;
 if(!ready){$('authmsg').textContent='ยังไม่ได้เชื่อม Supabase: ทำตามคู่มือ SETUP.md ก่อนเปิดใช้งาน';$('login').disabled=true;$('signup').disabled=true}
